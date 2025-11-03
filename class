@@ -1,0 +1,139 @@
+var name ="Alice";
+var name = "Arpit";
+
+console.log(name);
+
+
+
+const num= (n) => n%2===0 ? "True" : "False";
+console.log(num(3));
+
+
+
+let greet = (Name) => "Hello, " + Name + "!";
+console.log(greet("Bhavya"));
+
+
+
+let add =(a,b) => a+b;
+console.log(add(5,7));
+
+
+
+const numbers =[1,2,3,4,5];
+
+const squares = numbers.map(num => num * num);
+console.log(squares);
+
+
+const name = "Arpit";
+const age = 19;
+console.log(`Hello, my name is ${name} and I am ${age} years old,i was born in ${2025 - age}.`);
+
+
+
+const user = "Arpit";
+const points=120;
+console.log(`Hey ${user}, you have ${points} points!`);
+
+
+
+const person ={
+    firstName : "Arpit",
+    lastName: "Gupta",
+    age : 19,
+    introduce: function(){
+        console.log(`Hello, my name is ${this.firstName} ${this.lastName}
+        and I am ${this.age} years old.`);
+    },
+};
+
+console.log(person.firstName); // console.log(person["firstName"]);
+console.log(person.lastName); // console.log(person["lastName"]);
+person.introduce();
+
+
+
+
+
+
+const person ={
+    firstName : "Arpit",
+    lastName: "Gupta",
+    age : 19,
+};
+person.birthYear =2025 - person.age;
+person.who = () => `Hey my name is ${person.firstName} ${person.lastName}, I am ${person.age} years old and I was born in ${person.birthYear}.`;
+
+console.log(person.who());
+
+
+
+
+
+const fruits = ["apple", "banana", "kiwi" , "mango"];
+
+ const [firstFruit1, secondFruit] = fruits;  //apple , banana
+ const [firstFruit2, , thirdFruit] = fruits;  //apple , kiwi
+
+console.log(firstFruit2);
+console.log(thirdFruit);
+
+
+
+const person = {
+    name : "Arpit",
+    age : 19,
+};
+const {name : firstName, age : umr} = person;
+
+console.log(firstName);
+console.log(umr);
+
+
+
+
+
+const arr = [1,2,3,4,5,6,7,8,9];
+const arr2 = [10,11,12,13];
+ const result1 = arr.concat(arr2);  //or const result2 = [...arr, ...arr2];
+console.log(result1);
+
+const result =[...arr];
+console.log(result);
+
+
+
+
+console.log(10);
+
+console.log(20);
+
+console.log(30);
+
+console.log(40);
+setTimeout(()=> console.log("Hello"), 2000);
+
+console.log(50);
+
+
+
+let count =1;
+const timer  = setInterval(() => {
+    console.log("Hello");
+    count++;
+    if(count>4) clearInterval(timer);
+}, 3000);
+
+
+
+let count = 1;
+const bomb = setInterval(() => {
+    console.log("Bomb will explode in "+ (6 - count) + " seconds");
+    count++;
+    if(count > 6) {
+        console.log("Boom exploded!");
+        clearInterval(bomb);
+    }
+}, 1000);
+
